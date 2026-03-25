@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,margin=1.8cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{array}
+\usepackage{tabularx}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlist[itemize]{leftmargin=1.5em, itemsep=0.2em, topsep=0.25em}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{1.1em}{0.5em}
+
+\pagestyle{empty}
+
+\newcommand{\cvname}[1]{{\LARGE\bfseries #1}}
+\newcommand{\cvtagline}[1]{{\normalsize #1}}
+\newcommand{\cventry}[4]{%
+  \textbf{#1}\hfill #2\\
+  \emph{#3}\\
+  #4\par
+}
+\newcommand{\cvsubentry}[2]{%
+  \textit{#1}\hfill #2\par
+}
+
+\begin{document}
+
+\cvname{Thibaut Modrzyk}
+
+% \cvtagline{Academic CV}
+
+\href{mailto:thibaut.modrzyk@creatis.insa-lyon.fr}{thibaut.modrzyk@creatis.insa-lyon.fr}
+\textbar{}
+Lyon, France
+\textbar{}
+\href{https://tmodrzyk.github.io/}{Webpage}
+\textbar{}
+\href{https://scholar.google.com/citations?user=f2oseyEAAAAJ&hl=en}{Google Scholar}
+\textbar{}
+\href{https://www.youtube.com/@Deepia-ls2fo}{Youtube}
+\section*{Research Interests}
+I am interested in optimization for inverse problems and computational imaging.
+My research focuses on developing algorithms for Poisson inverse problems that integrate deep neural networks.
+
+\section*{Education}
+\cventry
+  {Ph.D. in Signal Processing}
+  {2023-2026}
+  {Institut National des Sciences Appliquées de Lyon}
+  {Thesis: ``Deep Learning-Enhanced Computed Tomography Imaging for Nuclear Medicine'' \\Thesis Advisors: Ane Etxebeste, Elie Bretin, Voichita Maxim}
+
+\cventry
+  {M.Sc. in Computer Science}
+  {2021--2023}
+  {Université Claude Bernard Lyon 1, Lyon, France}
+  {Specialization on Data and Intelligence for Smart Systems.}
+  
+\cventry
+  {B.Sc. in Computer Science}
+  {2020--2021}
+  {Université Claude Bernard Lyon 1, Lyon, France}
+  {Specializations on computer vision and machine learning.}
+
+  \cventry
+  {B.Sc. in Mathematics}
+  {2019-2020}
+  {Université Grenoble-Alpes, Grenoble, France}
+  {Topology, Algebra, Differential calculus, Measure theory, Differential equations}
+\cventry
+  {Preparatory Class for Engineering Schools}
+  {2017--2019}
+  {Jean Perrin High School, Lyon, France}
+  {Head of class, passed with honors.}
+
+\section*{Professional Experience}
+\cventry
+  {Youtube Partner: \href{https://www.youtube.com/@Deepia-ls2fo}{Deepia}}
+  {2024--present}
+  {Science communication}
+  {Produce animated videos on various machine learning topics, Youtube channel: \href{https://www.youtube.com/@Deepia-ls2fo}{Deepia}}
+\cventry
+  {Thales Land \& Air Systems}
+  {2023}
+  {Research Intern}
+  {Deep Leaning for small infrared targets detection, advised by Nicolas Roussel and Thibault Armand.}
+
+\cventry
+  {Ecole Normale Supérieure de Lyon}
+  {2020}
+  {Research Intern}
+  {Adaptation of sparse matrix computations from FORTRAN to CUDA, advised by Thierry Gautier.}
+
+\section*{Publications}
+\begin{itemize}
+  \item Julian Tachella, Matthieu Terris, Samuel Hurault, Andrew Wang and many others, ``DeepInverse: A Python package for solving imaging inverse problems with deep learning'', \emph{The Journal of Open Source Software}, 2025
+  \item Thibaut Modrzyk, Ane Etxebeste, Elie Bretin, Voichita Maxim, ``Fast deconvolution using a combination of Richardson-Lucy iterations and diffusion regularization'', \emph{Proceedings of the 2024 European Signal Processing Conference}, 2024
+\end{itemize}
+
+\section*{Submitted and Preprints}
+\begin{itemize}
+  \item Thibaut Modrzyk, Ane Etxebeste, Elie Bretin, Voichita Maxim, ``A convergent Plug-and-Play Majorization-Minimization algorithm for Poisson inverse problems'', submitted to \emph{IEEE Transactions on Image Processing}, 2025
+\end{itemize}
+
+\section*{Communications}
+\begin{itemize}
+  \item Invited talk for a seminar at \emph{L2I-Toulouse}, ``Hybrid methods for computational imaging with applications to Poisson inverse problems'', 2026
+  \item Poster at \emph{SyneRBI}, ``PnP-MM: Convergent Plug-and-Play reconstruction for Positron Emission Tomography'', 2026
+  \item Poster at \emph{AI Wild West}, ``MLEM as a Bregman mirror descent'', 2026
+  \item Poster at \emph{POPILS}, ``A Plug-and-Play Method for Poisson Inverse Problems in Medical Imaging'', 2025
+  \item Poster at \emph{IABM 2025}, ``Blind deconvolution with Poisson noise: a convergent plug-and-play algorithm'', 2025
+  \item Poster at \emph{EUSIPCO 2024}, ``Fast deconvolution using a combination of Richardson-Lucy iterations and diffusion regularisation'', 2024
+  \item Poster at \emph{IABM 2024}, ``Deep Learning for Deconvolution: Application to Compton Camera Imaging'', 2024
+\end{itemize}
+
+\section*{Teaching}
+\cventry
+  {Teaching Assistant}
+    {2023--2026}
+    {Computer Science Department, Université Claude Bernard Lyon 1}
+    {Undergraduate and graduate courses in C++, Operating Systems, Compilers, and Parallel Programming}
+
+\section*{Other}
+\cventry
+  {DeepInverse Contributor and Maintainer}
+  {2025--present}
+  {Open-source Python package for solving imaging inverse problems}
+  {}
+
+\end{document}
